@@ -100,7 +100,7 @@ body {
 }
 
 .nav-link:hover {
-    background: rgba(99, 102, 241, 0.2);
+    background: rgba(54, 189, 185, 0.2);
     color: var(--primary-color);
     transform: translateY(-2px);
 }
@@ -117,7 +117,7 @@ body {
 
 .glass-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 20px 60px rgba(99, 102, 241, 0.3);
+    box-shadow: 0 20px 60px rgba(54, 189, 185, 0.3);
     border-color: var(--primary-color);
 }
 
@@ -139,7 +139,7 @@ body {
     border-radius: 50%;
     overflow: hidden;
     border: 5px solid var(--bg-dark);
-    box-shadow: 0 20px 60px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 20px 60px rgba(54, 189, 185, 0.5);
     z-index: 1;
 }
 
@@ -178,12 +178,12 @@ body {
 .primary-btn {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     color: white;
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.4);
 }
 
 .primary-btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.6);
+    box-shadow: 0 15px 40px rgba(54, 189, 185, 0.6);
 }
 
 .secondary-btn {
@@ -291,7 +291,7 @@ body {
 .social-icon:hover {
     background: var(--primary-color);
     transform: translateY(-5px) rotate(360deg);
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.5);
 }
 
 /* Skills Section */
@@ -321,7 +321,7 @@ body {
 }
 
 .skill-tag {
-    background: rgba(99, 102, 241, 0.2);
+    background: rgba(54, 189, 185, 0.2);
     color: var(--primary-color);
     padding: 8px 16px;
     border-radius: 20px;
@@ -404,7 +404,7 @@ body {
 }
 
 .filter-btn:hover {
-    background: rgba(99, 102, 241, 0.2);
+    background: rgba(54, 189, 185, 0.2);
     border-color: var(--primary-color);
     transform: translateY(-3px);
 }
@@ -412,7 +412,7 @@ body {
 .filter-btn.active {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     border-color: transparent;
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.4);
 }
 
 .project-item {
@@ -515,7 +515,7 @@ body {
 }
 
 .project-tags span {
-    background: rgba(139, 92, 246, 0.2);
+    background: rgba(84, 189, 185, 0.2);
     color: var(--secondary-color);
     padding: 6px 14px;
     border-radius: 15px;
@@ -548,7 +548,7 @@ body {
 
 .view-project-btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.6);
+    box-shadow: 0 15px 40px rgba(54, 189, 185, 0.6);
 }
 
 /* ========================================
@@ -743,7 +743,7 @@ body {
 .social-card:hover {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.5);
 }
 
 .social-card i {
@@ -808,7 +808,7 @@ body {
 
 .certificate-display a:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.6);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.6);
 }
 
 .carousel-btn {
@@ -905,8 +905,8 @@ body {
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    background: rgba(99, 102, 241, 0.1);
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+    background: rgba(54, 189, 185, 0.1);
+    box-shadow: 0 0 0 3px rgba(54, 189, 185, 0.1);
 }
 
 .form-group textarea {
@@ -929,12 +929,12 @@ body {
     gap: 10px;
     align-self: center;
     transition: all 0.3s;
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.4);
 }
 
 .submit-btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.6);
+    box-shadow: 0 15px 40px rgba(54, 189, 185, 0.6);
 }
 
 .submit-btn:active {
@@ -1058,7 +1058,7 @@ body {
 
 .scroll-top:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.6);
+    box-shadow: 0 10px 30px rgba(54, 189, 185, 0.6);
 }
 
 .hero-role {
@@ -1131,7 +1131,7 @@ section[id] {
 }
 
 .nav-link.active {
-    background: rgba(99, 102, 241, 0.2);
+    background: rgba(54, 189, 185, 0.2);
     color: var(--text-primary);
 }
 
